@@ -1,0 +1,16 @@
+BRAIN TUMOR VOLUMETRIC ANALYSIS
+================================
+
+Tumor Type: Glioblastoma (WHO Grade IV)
+Location: Right Frontal Lobe
+
+Volume Measurements:
+  Necrotic Core:      0.39 cm³
+  Enhancing Tumor:    2.58 cm³
+  Non-Enhancing:      7.06 cm³
+  Peritumoral Edema:  9.55 cm³
+  ─────────────────────────────
+  Total Lesion:       19.58 cm³
+
+Tumor Core Volume:    2.97 cm³
+Enhancement Ratio:    86.6%

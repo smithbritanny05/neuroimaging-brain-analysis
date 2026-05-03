@@ -1,0 +1,19 @@
+CORTICAL SURFACE STATISTICS
+============================
+
+Thickness Analysis:
+  Mean Cortical Thickness: 3.05 mm
+  Range: 1.90 - 4.50 mm
+
+Regional Parcellation:
+  0: Other cortical areas
+  1: Primary Motor Cortex (M1)
+  2: Primary Sensory Cortex (S1)
+  3: Prefrontal Cortex
+  4: Visual Cortex (V1)
+  5: Temporal Cortex
+
+fMRI Analysis:
+  Task: Motor (finger tapping)
+  Peak Activation: Motor cortex (T > 3.5)
+  Secondary: Sensory cortex (T > 2.5)
